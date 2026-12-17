@@ -1,9 +1,9 @@
 import random
 # 1-Player
 # 2-Computer
-count1 = 0
-count2 = 0
-count3 = 0
+count1 = 0 # Player counter
+count2 = 0 # Computer counter
+count3 = 0 # Tie counter
 
 event = ["rock","paper","scissor"]
 while True:
@@ -13,7 +13,7 @@ while True:
      event1 = input("Rock Paper Scissor") 
      event1.lower()
      print(event1)
-     event2 = random.choice(event)
+     event2 = random.choice(event) # computer randomly give one choice
      print(event2)
      if event1=="rock" and event2 == "paper":
           print("Computer wins!!!!")
@@ -45,4 +45,5 @@ while True:
     else:
        break
 print(count1)
-print(count2)        
+print(count2)  
+print(count3)      
